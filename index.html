@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en" class="layout-editorial">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Minecraft Crash Fix — Cinderfall Crash Compass</title>
+  <meta name="description" content="Read crash logs, spot conflicting or missing mods, and get a clear fix report for Minecraft crash fix on Forge and Fabric. Offline and single-player.">
+  <meta name="keywords" content="minecraft crash fix, minecraft crash log reader, mod conflict detector minecraft, missing dependency minecraft, forge fabric compatibility check, minecraft crash report tool, offline minecraft crash analysis">
+  <meta name="author" content="Cinderfall Crash Compass">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#0d0a12">
+  <link rel="canonical" href="https://surgezaawaken.github.io/minecraft-crash-fix/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cinderfall Crash Compass">
+  <meta property="og:title" content="Minecraft Crash Fix — Cinderfall Crash Compass">
+  <meta property="og:description" content="Read crash logs, spot conflicting or missing mods, and get a clear fix report for Minecraft crash fix on Forge and Fabric. Offline and single-player.">
+  <meta property="og:url" content="https://surgezaawaken.github.io/minecraft-crash-fix/">
+  <meta property="og:image" content="https://surgezaawaken.github.io/minecraft-crash-fix/assets/hero.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Minecraft Crash Fix — Cinderfall Crash Compass">
+  <meta name="twitter:description" content="Read crash logs, spot conflicting or missing mods, and get a clear fix report for Minecraft crash fix on Forge and Fabric. Offline and single-player.">
+  <meta name="twitter:image" content="https://surgezaawaken.github.io/minecraft-crash-fix/assets/hero.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700;800&amp;family=Manrope:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Cinderfall Crash Compass", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11", "softwareVersion": "1.0.0", "description": "Read crash logs, spot conflicting or missing mods, and get a clear fix report for Minecraft crash fix on Forge and Fabric. Offline and single-player.", "url": "https://surgezaawaken.github.io/minecraft-crash-fix/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "featureList": ["Crash log analysis", "Mod conflict detection", "Missing dependency detection", "Forge and Fabric compatibility checks", "One-click config backup", "Readable findings report"]}</script>
+</head>
+<body class="layout-editorial">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#"><span class="brand-mark">CC</span>Cinderfall Crash Compass</a>
+      <nav class="nav-links" aria-label="Page sections">
+        <a href="#how">Quick start</a>
+        <a href="#features">Inside</a>
+        <a href="#safety">Notes</a>
+        <a href="#faq">Details</a>
+      </nav>
+      <a class="btn primary" href="#download">Grab it</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="wrap hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span>Companion · single-player focus</p>
+        <h1>Read the crash, find the conflicting mods</h1>
+        <p class="tagline">A calm offline reader that turns a messy crash log into a plain findings report.</p>
+        <p class="lede">When a world refuses to load, Cinderfall Crash Compass gives you a minecraft crash fix path that starts with the evidence. It parses the log, flags conflicting and missing mods, and writes a readable report you can act on before touching your setup.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#download">Start download</a>
+          <a class="btn ghost" href="#features">Explore features</a>
+        </div>
+        <ul class="chips"><li>Offline analysis</li>
+<li>Forge and Fabric</li>
+<li>Readable report</li>
+<li>Config backup</li></ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="assets/hero.svg" width="1200" height="630" alt="Cinderfall Crash Compass – interface and feature overview">
+        <figcaption><span>Read the crash, find the conflict, get back in.</span><span>Version 1.0.0</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="wrap download" id="download" aria-labelledby="download-title">
+      <div class="dl-copy">
+        <p class="eyebrow"><span class="dot"></span>Build channel</p>
+        <h2 id="download-title">Cinderfall Crash Compass current build</h2>
+        <p>Get the Windows build and run it beside your game folder. Point it at a crash log, read the findings, and keep a dated config backup before you change anything. It serves the 1.0.0 build directly from this page.</p>
+        <dl class="facts">
+          <div><dt>Version</dt><dd>1.0.0</dd></div>
+          <div><dt>Platform</dt><dd>Windows 11 ready</dd></div>
+          <div><dt>Usage</dt><dd>Offline sessions</dd></div>
+          <div><dt>Channel</dt><dd>Stable</dd></div>
+        </dl>
+        <p class="fine">Run as administrator the first time to seed the settings directory. Later launches work unprivileged. Avoid read-only folders like Program Files. Windows 10 or 11, 64-bit.</p>
+      </div>
+      <div class="dl-card">
+        <div class="pw-row">
+          <span class="pw-label">Password</span>
+          <code id="pw">github</code>
+          <button class="copy" id="copyPw" type="button" aria-label="Copy the access code">Copy</button>
+        </div>
+        <div class="progress" id="dlProg" hidden>
+          <div class="bar"><i id="dlFill"></i></div>
+          <span id="dlPct" aria-live="polite">0%</span>
+        </div>
+        <button class="dl-btn" id="dlBtn" type="button">
+          <span class="dl-label">Start download</span>
+          <span class="size">v1.0.0</span>
+        </button>
+        <p class="dl-note">Plain archive for Windows. Keep it, then open the folder in Explorer.</p>
+      </div>
+    </section>
+
+    <section class="wrap section" id="how" aria-labelledby="how-title">
+      <div class="section-head">
+        <h2 id="how-title">From download to first run</h2>
+        <p>No command line and no admin dance beyond the first start.</p>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <span class="n">01</span>
+          <h3>Point at the log</h3>
+          <p>Choose the crash log from your last launch. The tool reads it locally and never uploads anything to a server.</p>
+        </div>
+        <div class="step reveal">
+          <span class="n">02</span>
+          <h3>Review the findings</h3>
+          <p>Work through the report: conflicts, missing dependencies, and version mismatches appear as separate, clearly labeled cards.</p>
+        </div>
+        <div class="step reveal">
+          <span class="n">03</span>
+          <h3>Back up and adjust</h3>
+          <p>Save a dated config backup, then make the changes the report suggests and relaunch your single-player world.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section" id="features" aria-labelledby="features-title">
+      <div class="section-head">
+        <h2 id="features-title">The whole feature set on one screen</h2>
+        <p>All of it stays local; you can leave any option untouched.</p>
+      </div>
+      <div class="features-grid">
+        <article class="feature reveal" data-feature="01">
+          <span class="num">01</span>
+          <h3>Crash log analysis</h3>
+          <p>Parses the supplied crash log into sections, separates the root cause from follow-on errors, and highlights the lines worth reading first.</p>
+        </article>
+        <article class="feature reveal" data-feature="02">
+          <span class="num">02</span>
+          <h3>Mod conflict detection</h3>
+          <p>Compares loaded mod identifiers and reported failures to surface pairs that clash, with the log line that points at each one.</p>
+        </article>
+        <article class="feature reveal" data-feature="03">
+          <span class="num">03</span>
+          <h3>Missing dependency detection</h3>
+          <p>Lists required mods that never loaded, shows which entry asked for them, and groups the gaps so you can fix them in one pass.</p>
+        </article>
+        <article class="feature reveal" data-feature="04">
+          <span class="num">04</span>
+          <h3>Forge and Fabric compatibility checks</h3>
+          <p>Reads loader and mod metadata for mismatched game versions and loader families, then marks entries that cannot work together.</p>
+        </article>
+        <article class="feature reveal" data-feature="05">
+          <span class="num">05</span>
+          <h3>One-click config backup</h3>
+          <p>Copies your current config set to a dated folder before you change anything, so a bad edit is easy to reverse later.</p>
+        </article>
+        <article class="feature reveal" data-feature="06">
+          <span class="num">06</span>
+          <h3>Readable findings report</h3>
+          <p>Turns the raw log into a short report with plain headings, per-finding evidence, and a checklist you can follow in order.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="wrap section" id="safety" aria-labelledby="safety-title">
+      <div class="safety">
+        <div>
+          <p class="eyebrow"><span class="dot"></span>Limits</p>
+          <h2 id="safety-title">What this tool will not do</h2>
+          <p class="note">Made for offline runs and single-player profiles. Check the limits first.</p>
+        </div>
+        <ul>
+          <li>Built for offline, single-player worlds only; it does not interact with multiplayer servers or anti-helper systems.</li>
+          <li>It reads logs and metadata and writes a report; it does not alter gameplay or grant items.</li>
+          <li>Config backups are yours to keep and restore; the tool never deletes your existing settings.</li>
+          <li>No network features are required for analysis, so your logs stay on your machine.</li>
+          <li>Use it on worlds you own and with mods whose licenses allow local inspection.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="wrap section" id="faq" aria-labelledby="faq-title">
+      <div class="section-head">
+        <h2 id="faq-title">Frequent notes</h2>
+        <p>Installation, updates and the limits, answered without marketing.</p>
+      </div>
+      <div class="faq-grid">
+        <details class="reveal">
+          <summary>Does this work with both Forge and Fabric?</summary>
+          <p>Yes. It reads loader and mod metadata from either family and flags entries that mix versions or loaders in a way the log shows as incompatible.</p>
+        </details>
+        <details class="reveal">
+          <summary>Will it fix the crash automatically?</summary>
+          <p>No. It explains what the log shows and suggests an order of changes. You decide what to adjust in your own setup and relaunch when ready.</p>
+        </details>
+        <details class="reveal">
+          <summary>Is my crash log uploaded anywhere?</summary>
+          <p>No. Analysis runs locally, and the findings report is written to your machine. No network connection is needed to read a log.</p>
+        </details>
+        <details class="reveal">
+          <summary>What does the config backup include?</summary>
+          <p>A dated copy of your current config set is created before you make changes, so you can compare or restore it if a later edit causes trouble.</p>
+        </details>
+        <details class="reveal">
+          <summary>Can it find a missing dependency?</summary>
+          <p>It groups required mods that failed to load and shows which entry requested them, which usually points straight at the gap in your setup.</p>
+        </details>
+        <details class="reveal">
+          <summary>Is this an official Minecraft tool?</summary>
+          <p>No. Cinderfall Crash Compass is an independent utility that reads logs. It is not affiliated with or endorsed by Mojang or any loader project.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <div class="foot-brand"><span class="brand-mark">CC</span>Cinderfall Crash Compass</div>
+          <p style="margin-top:10px;max-width:44ch">Read the crash, find the conflict, get back in.. Separate project for local sessions only.</p>
+        </div>
+        <div class="foot-meta">
+          Version 1.0.0 · 2026<br>
+          MIT licensed · no analytics
+        </div>
+      </div>
+      <p class="keywords">People also look for: minecraft crash fix, minecraft crash log reader, mod conflict detector minecraft, missing dependency minecraft, forge fabric compatibility check, minecraft crash report tool, offline minecraft crash analysis, minecraft, crash-log, mod-conflicts, forge, fabric, dependency-check, windows-utility, offline-tool</p>
+      <p style="margin-top:14px;font-size:.74rem">Cinderfall Crash Compass is not affiliated with, endorsed by, or sponsored by any game publisher. Game names and trademarks belong to their respective owners.</p>
+    </div>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
